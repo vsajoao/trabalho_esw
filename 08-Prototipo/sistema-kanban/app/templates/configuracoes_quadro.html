@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+
+{% block title %}Configuracoes de {{ quadro.nome }} | Sistema Kanban{% endblock %}
+
+{% block content %}
+  <nav class="trilha" aria-label="Navegacao contextual">
+    <a href="{{ url_for('apresentacao.projetos') }}">Projetos</a>
+    <span aria-hidden="true">/</span>
+    <a href="{{ url_for('apresentacao.quadros', projeto_id=quadro.projeto_id) }}">Quadros</a>
+    <span aria-hidden="true">/</span>
+    <a href="{{ url_for('apresentacao.quadro', quadro_id=quadro.id) }}">{{ quadro.nome }}</a>
+    <span aria-hidden="true">/</span>
+    <span aria-current="page">Configuracoes</span>
+  </nav>
+  <p class="eyebrow">Configuracoes do quadro</p>
+  <h1>{{ quadro.nome }}</h1>
+
+  <div class="acoes">
+    <a class="botao" href="{{ url_for('apresentacao.nova_raia', quadro_id=quadro.id) }}">Nova raia</a>
+    <a href="{{ url_for('apresentacao.quadro', quadro_id=quadro.id) }}">Voltar ao quadro</a>
+  </div>
+
+  <section>
+    <h2>Raias</h2>
+    {% if raias %}
+      <div class="lista-raias">
+        {% for raia in raias %}
+          <article class="painel item-configuracao">
+            <div>
+              <p class="numero-coluna">Ordem {{ raia.ordem + 1 }}</p>
+              <h3>{{ raia.nome }}</h3>
+            </div>
+            <div class="acoes">
+              <a href="{{ url_for('apresentacao.editar_raia_rota', quadro_id=quadro.id, raia_id=raia.id) }}">Editar</a>
+              <a href="{{ url_for('apresentacao.excluir_raia_rota', quadro_id=quadro.id, raia_id=raia.id) }}">Excluir</a>
+            </div>
+          </article>
+        {% endfor %}
+      </div>
+    {% else %}
+      <p>Nenhuma raia cadastrada.</p>
+    {% endif %}
+  </section>
+
+  <section class="secao-configuracao">
+    <h2>Limites WIP</h2>
+    <p>Deixe o campo vazio para manter o limite como Nao configurado.</p>
+    <form class="formulario painel" action="{{ url_for('apresentacao.limites_wip', quadro_id=quadro.id) }}" method="post">
+      {% for coluna in colunas %}
+        {% set campo = 'limite_' ~ coluna.id %}
+        <label for="{{ campo }}">{{ coluna.nome }}</label>
+        <input id="{{ campo }}" name="{{ campo }}" type="number" min="0" step="1" value="{{ request.form.get(campo, coluna.limite_wip if coluna.limite_wip is not none else '') }}" aria-describedby="ajuda-{{ campo }}{% if erros.get(campo) %} erro-{{ campo }}{% endif %}">
+        <small id="ajuda-{{ campo }}">Inteiro maior ou igual a zero.</small>
+        {% if erros.get(campo) %}<p id="erro-{{ campo }}" class="erro-campo">{{ erros[campo] }}</p>{% endif %}
+      {% endfor %}
+      <button type="submit">Salvar limites WIP</button>
+    </form>
+  </section>
+{% endblock %}

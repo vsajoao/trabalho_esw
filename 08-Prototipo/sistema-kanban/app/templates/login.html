@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block title %}Login | Sistema Kanban{% endblock %}
+
+{% block content %}
+  <p class="eyebrow">Prototipo 1.0</p>
+  <h1>Entrar</h1>
+  <form class="painel formulario" method="post">
+    <label for="email">E-mail</label>
+    <input id="email" name="email" type="email" autocomplete="email" required value="{{ request.form.get('email', '') }}">
+
+    <label for="senha">Senha</label>
+    <input id="senha" name="senha" type="password" autocomplete="current-password" required>
+
+    <button type="submit">Entrar</button>
+  </form>
+  <p>Nao possui uma conta? <a href="{{ url_for('apresentacao.cadastro') }}">Criar conta</a>.</p>
+{% endblock %}

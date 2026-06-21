@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" fill="#202124" width="1600" height="1060" viewBox="0 0 1600 1060">
+  <style>
+    text{font-family:Arial,sans-serif;fill:#202124}.title{font-size:32px;font-weight:700}.ft{font-size:23px;font-weight:700}.label{font-size:18px}.small{font-size:16px}.panel{fill:#fff;stroke:#202124;stroke-width:3}.bar,.head,.button{fill:#e5e7eb;stroke:#202124;stroke-width:2}.field,.card{fill:#fff;stroke:#555;stroke-width:2}.selected{fill:#f3f4f6;stroke:#202124;stroke-width:4}.warn{fill:#fff;stroke:#8a5a00;stroke-width:4}.msg{fill:#f3f4f6;stroke:#202124;stroke-width:2}
+  </style>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#202124"/></marker></defs>
+  <rect width="1600" height="1060" fill="#f7f7f5"/><text x="40" y="48" font-size="32" font-weight="700">Storyboard 05 - Movimentação de cartões</text>
+  <g transform="translate(40 80)"><rect fill="#fff" stroke="#202124" stroke-width="3" width="740" height="440" rx="8"/><rect fill="#e5e7eb" stroke="#202124" stroke-width="2" width="740" height="48" rx="8"/><text x="20" y="32" font-size="23" font-weight="700">1. Selecionar cartão</text>
+    <text x="22" y="85" font-size="18">Raia: Produto</text><rect x="22" y="102" width="220" height="42" fill="#e5e7eb" stroke="#202124" stroke-width="2"/><text x="50" y="130" font-size="16">A Fazer  2/5</text><rect x="252" y="102" width="220" height="42" fill="#e5e7eb" stroke="#202124" stroke-width="2"/><text x="280" y="130" font-size="16">Fazendo  2/3</text><rect x="482" y="102" width="220" height="42" fill="#e5e7eb" stroke="#202124" stroke-width="2"/><text x="510" y="130" font-size="16">Feito  4/--</text>
+    <rect x="35" y="180" width="194" height="88" fill="#f3f4f6" stroke="#202124" stroke-width="4"/><text x="52" y="212" font-size="16">KAN-20 · Alta</text><text x="52" y="240" font-size="16">Implementar login</text>
+    <rect x="35" y="300" width="194" height="40" fill="#e5e7eb" stroke="#202124" stroke-width="2"/><text x="85" y="327" font-size="16">Mover para...</text>
+    <text x="270" y="212" font-size="18">Opções:</text><text x="270" y="247" font-size="16">• arrastar com mouse/touchpad</text><text x="270" y="280" font-size="16">• usar “Mover para” pelo teclado</text>
+  </g>
+  <g transform="translate(820 80)"><rect fill="#fff" stroke="#202124" stroke-width="3" width="740" height="440" rx="8"/><rect fill="#e5e7eb" stroke="#202124" stroke-width="2" width="740" height="48" rx="8"/><text x="20" y="32" font-size="23" font-weight="700">2. Escolher destino</text>
+    <text x="95" y="110" font-size="18">Cartão</text><rect x="95" y="125" width="550" height="42" fill="#fff" stroke="#555" stroke-width="2"/><text x="115" y="153" font-size="16">KAN-20 · Implementar login</text>
+    <text x="95" y="215" font-size="18">Coluna de destino</text><rect x="95" y="230" width="250" height="42" fill="#fff" stroke="#555" stroke-width="2"/><text x="115" y="258" font-size="16">Fazendo</text>
+    <text x="395" y="215" font-size="18">Raia de destino</text><rect x="395" y="230" width="250" height="42" fill="#fff" stroke="#555" stroke-width="2"/><text x="415" y="258" font-size="16">Infraestrutura</text>
+    <rect x="380" y="330" width="125" height="42" fill="#e5e7eb" stroke="#202124" stroke-width="2"/><text x="405" y="358" font-size="16">Cancelar</text><rect x="520" y="330" width="125" height="42" fill="#e5e7eb" stroke="#202124" stroke-width="2"/><text x="545" y="358" font-size="16">Confirmar</text>
+  </g>
+  <g transform="translate(40 570)"><rect fill="#fff" stroke="#202124" stroke-width="3" width="740" height="440" rx="8"/><rect fill="#e5e7eb" stroke="#202124" stroke-width="2" width="740" height="48" rx="8"/><text x="20" y="32" font-size="23" font-weight="700">3. Posição atualizada</text>
+    <rect x="35" y="70" width="670" height="50" fill="#f3f4f6" stroke="#202124" stroke-width="2"/><text x="58" y="102" font-size="18">Cartão movimentado com sucesso.</text>
+    <text x="35" y="165" font-size="18">Raia: Infraestrutura</text><rect x="35" y="180" width="210" height="42" fill="#e5e7eb" stroke="#202124" stroke-width="2"/><text x="63" y="208" font-size="16">A Fazer  1/5</text><rect x="265" y="180" width="210" height="42" fill="#e5e7eb" stroke="#202124" stroke-width="2"/><text x="293" y="208" font-size="16">Fazendo  3/3</text><rect x="495" y="180" width="210" height="42" fill="#e5e7eb" stroke="#202124" stroke-width="2"/><text x="523" y="208" font-size="16">Feito  0/--</text>
+    <rect x="278" y="250" width="184" height="82" fill="#f3f4f6" stroke="#202124" stroke-width="4"/><text x="295" y="282" font-size="16">KAN-20 · Alta</text><text x="295" y="310" font-size="16">Implementar login</text>
+    <path d="M135 290 C190 350,230 350,278 300" fill="none" stroke="#202124" stroke-width="3" marker-end="url(#arrow)"/><text x="35" y="395" font-size="16">Dados preservados e movimentação registrada.</text>
+  </g>
+  <g transform="translate(820 570)"><rect fill="#fff" stroke="#202124" stroke-width="3" width="740" height="440" rx="8"/><rect fill="#e5e7eb" stroke="#202124" stroke-width="2" width="740" height="48" rx="8"/><text x="20" y="32" font-size="23" font-weight="700">4. Aviso WIP sem bloqueio</text>
+    <rect x="45" y="85" width="650" height="88" fill="#fff" stroke="#8a5a00" stroke-width="4" rx="6"/><text x="70" y="118" font-size="18">Limite WIP atingido: 3 de 3 cartões.</text><text x="70" y="150" font-size="16">A movimentação continua permitida.</text>
+    <text x="45" y="220" font-size="18">Mover KAN-22 para Fazendo?</text><text x="45" y="260" font-size="16">Após confirmar, a coluna ficará com 4 de 3 cartões.</text>
+    <rect x="390" y="310" width="130" height="42" fill="#e5e7eb" stroke="#202124" stroke-width="2"/><text x="415" y="338" font-size="16">Cancelar</text><rect x="535" y="310" width="160" height="42" fill="#e5e7eb" stroke="#202124" stroke-width="2"/><text x="548" y="338" font-size="16">Mover mesmo assim</text>
+    <text x="45" y="400" font-size="16">O aviso informa a condição; não impede a ação.</text>
+  </g>
+</svg>

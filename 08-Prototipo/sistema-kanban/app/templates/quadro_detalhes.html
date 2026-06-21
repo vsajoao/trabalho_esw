@@ -1,0 +1,93 @@
+{% extends "base.html" %}
+
+{% block title %}{{ quadro.nome }} | Sistema Kanban{% endblock %}
+{% block container_class %}container-quadro{% endblock %}
+
+{% block content %}
+  <nav class="trilha" aria-label="Navegacao contextual">
+    <a href="{{ url_for('apresentacao.projetos') }}">Projetos</a>
+    <span aria-hidden="true">/</span>
+    <a href="{{ url_for('apresentacao.quadros', projeto_id=quadro.projeto_id) }}">Quadros</a>
+    <span aria-hidden="true">/</span>
+    <span aria-current="page">{{ quadro.nome }}</span>
+  </nav>
+  <p class="eyebrow">Quadro Kanban</p>
+  <h1>{{ quadro.nome }}</h1>
+  <p>{{ quadro.descricao or "Quadro sem descricao." }}</p>
+
+  <div class="acoes">
+    <a class="botao" href="{{ url_for('apresentacao.metricas_quadro', quadro_id=quadro.id) }}">Metricas</a>
+    <a class="botao" href="{{ url_for('apresentacao.configuracoes_quadro', quadro_id=quadro.id) }}">Configuracoes</a>
+    <a class="botao" href="{{ url_for('apresentacao.editar_quadro_rota', quadro_id=quadro.id) }}">Editar quadro</a>
+    <a href="{{ url_for('apresentacao.excluir_quadro_rota', quadro_id=quadro.id) }}">Excluir quadro</a>
+    <a href="{{ url_for('apresentacao.quadros', projeto_id=quadro.projeto_id) }}">Voltar a lista</a>
+  </div>
+
+  <h2>Quadro</h2>
+  {% if not raias %}
+    <p>Nenhuma raia cadastrada. Use Configuracoes para criar uma raia.</p>
+  {% endif %}
+  <div class="colunas cabecalhos-quadro">
+    {% for item in colunas %}
+      <section class="painel{% if item.limite_atingido %} limite-atingido{% endif %}">
+        <p class="numero-coluna">Coluna {{ item.registro.ordem + 1 }}</p>
+        <div class="cabecalho-coluna">
+          <h3>{{ item.registro.nome }}</h3>
+          {% if item.registro.limite_wip is not none %}
+            <span
+              class="chip-wip"
+              aria-label="{{ 'Limite WIP atingido ou ultrapassado' if item.limite_atingido else 'Limite WIP disponivel' }}: {{ item.quantidade }} de {{ item.registro.limite_wip }}"
+              title="{{ 'Limite WIP atingido ou ultrapassado' if item.limite_atingido else 'Limite WIP disponivel' }}"
+            >WIP {{ item.quantidade }}/{{ item.registro.limite_wip }}</span>
+          {% endif %}
+        </div>
+        {% if item.limite_atingido %}
+          <p class="aviso-wip">Limite WIP atingido ou ultrapassado: {{ item.quantidade }} de {{ item.registro.limite_wip }} cartoes.</p>
+        {% endif %}
+      </section>
+    {% endfor %}
+  </div>
+  {% for raia in raias %}
+    <section class="raia-quadro">
+      <h3>Raia: {{ raia.nome }}</h3>
+      <div class="colunas">
+        {% for item in colunas %}
+          <div
+            class="celula-quadro"
+            data-destino-raia="{{ raia.id }}"
+            data-destino-coluna="{{ item.registro.id }}"
+            aria-label="{{ item.registro.nome }}, raia {{ raia.nome }}"
+          >
+            {% set cartoes_celula = cartoes.get((raia.id, item.registro.id), []) %}
+            {% if cartoes_celula %}
+              <div class="lista-cartoes-celula">
+                {% for cartao_item in cartoes_celula %}
+                  <article
+                    class="cartao prioridade-{{ cartao_item.registro.prioridade }}"
+                    draggable="true"
+                    data-mover-url="{{ url_for('apresentacao.mover_cartao_rota', quadro_id=quadro.id, cartao_id=cartao_item.registro.id) }}"
+                  >
+                    <p class="identificador-cartao">{{ cartao_item.registro.identificador }}</p>
+                    <h4><a href="{{ url_for('apresentacao.consultar_cartao', quadro_id=quadro.id, cartao_id=cartao_item.registro.id) }}">{{ cartao_item.registro.nome }}</a></h4>
+                    <p>Responsavel: {{ cartao_item.responsavel.nome }}</p>
+                    <p>Prazo: {{ cartao_item.registro.data_limite }}</p>
+                    <p>Prioridade: {{ cartao_item.registro.prioridade | capitalize }}</p>
+                    <a href="{{ url_for('apresentacao.consultar_cartao', quadro_id=quadro.id, cartao_id=cartao_item.registro.id) }}#mover-para">Mover para</a>
+                  </article>
+                {% endfor %}
+              </div>
+            {% endif %}
+            <a
+              class="novo-cartao"
+              href="{{ url_for('apresentacao.novo_cartao', quadro_id=quadro.id, raia_id=raia.id, coluna_id=item.registro.id) }}"
+              aria-label="Novo cartao em {{ item.registro.nome }}, raia {{ raia.nome }}"
+              title="Novo cartao em {{ item.registro.nome }}"
+            ><span aria-hidden="true">+</span> Novo cartao</a>
+          </div>
+        {% endfor %}
+      </div>
+    </section>
+  {% endfor %}
+{% endblock %}
+
+{% block scripts %}<script src="{{ url_for('static', filename='js/movimentacao.js') }}" defer></script>{% endblock %}

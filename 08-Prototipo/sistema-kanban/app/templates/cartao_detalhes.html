@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+
+{% block title %}{{ cartao.identificador }} | Sistema Kanban{% endblock %}
+
+{% block content %}
+  <nav class="trilha" aria-label="Navegacao contextual">
+    <a href="{{ url_for('apresentacao.projetos') }}">Projetos</a>
+    <span aria-hidden="true">/</span>
+    <a href="{{ url_for('apresentacao.quadros', projeto_id=quadro.projeto_id) }}">Quadros</a>
+    <span aria-hidden="true">/</span>
+    <a href="{{ url_for('apresentacao.quadro', quadro_id=quadro.id) }}">{{ quadro.nome }}</a>
+    <span aria-hidden="true">/</span>
+    <span aria-current="page">Cartao {{ cartao.identificador }}</span>
+  </nav>
+  <p class="eyebrow">{{ quadro.nome }}</p>
+  <h1>{{ cartao.identificador }} - {{ cartao.nome }}</h1>
+  <dl class="detalhes-cartao painel">
+    <div><dt>Responsavel</dt><dd>{{ responsavel.nome }} ({{ responsavel.email }})</dd></div>
+    <div><dt>Data limite para termino</dt><dd>{{ cartao.data_limite }}</dd></div>
+    <div><dt>Prioridade</dt><dd>{{ cartao.prioridade | capitalize }}</dd></div>
+    <div><dt>Raia</dt><dd>{{ raia.nome }}</dd></div>
+    <div><dt>Coluna</dt><dd>{{ coluna.nome }}</dd></div>
+    <div><dt>Descricao</dt><dd>{{ cartao.descricao }}</dd></div>
+  </dl>
+  <section class="painel secao-movimentacao" id="mover-para">
+    <h2>Mover para</h2>
+    <form class="formulario" action="{{ url_for('apresentacao.mover_cartao_rota', quadro_id=quadro.id, cartao_id=cartao.id) }}" method="post">
+      <label for="coluna_id">Coluna</label>
+      <select id="coluna_id" name="coluna_id" required aria-describedby="erro-coluna_id">
+        {% for opcao in colunas %}
+          <option value="{{ opcao.id }}"{% if opcao.id == coluna.id %} selected{% endif %}>{{ opcao.nome }}</option>
+        {% endfor %}
+      </select>
+      {% if erros_movimentacao.get('coluna_id') %}<p class="erro-campo" id="erro-coluna_id">{{ erros_movimentacao.coluna_id }}</p>{% endif %}
+
+      <label for="raia_id">Raia</label>
+      <select id="raia_id" name="raia_id" required aria-describedby="erro-raia_id">
+        {% for opcao in raias %}
+          <option value="{{ opcao.id }}"{% if opcao.id == raia.id %} selected{% endif %}>{{ opcao.nome }}</option>
+        {% endfor %}
+      </select>
+      {% if erros_movimentacao.get('raia_id') %}<p class="erro-campo" id="erro-raia_id">{{ erros_movimentacao.raia_id }}</p>{% endif %}
+      {% if erros_movimentacao.get('destino') %}<p class="erro-campo">{{ erros_movimentacao.destino }}</p>{% endif %}
+      <button type="submit">Mover cartao</button>
+    </form>
+  </section>
+  <div class="acoes">
+    <a class="botao" href="{{ url_for('apresentacao.editar_cartao_rota', quadro_id=quadro.id, cartao_id=cartao.id) }}">Editar cartao</a>
+    <a href="{{ url_for('apresentacao.excluir_cartao_rota', quadro_id=quadro.id, cartao_id=cartao.id) }}">Excluir cartao</a>
+    <a href="{{ url_for('apresentacao.quadro', quadro_id=quadro.id) }}">Voltar ao quadro</a>
+  </div>
+{% endblock %}

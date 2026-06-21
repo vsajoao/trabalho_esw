@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+
+{% block title %}{{ "Editar" if raia else "Nova" }} raia | Sistema Kanban{% endblock %}
+
+{% block content %}
+  <nav class="trilha" aria-label="Navegacao contextual">
+    <a href="{{ url_for('apresentacao.quadro', quadro_id=quadro.id) }}">{{ quadro.nome }}</a>
+    <span aria-hidden="true">/</span>
+    <a href="{{ url_for('apresentacao.configuracoes_quadro', quadro_id=quadro.id) }}">Configuracoes</a>
+    <span aria-hidden="true">/</span>
+    <span aria-current="page">{{ "Editar raia" if raia else "Nova raia" }}</span>
+  </nav>
+  <p class="eyebrow">{{ quadro.nome }}</p>
+  <h1>{{ "Editar raia" if raia else "Nova raia" }}</h1>
+  <form class="formulario painel" method="post">
+    <label for="nome">Nome da raia</label>
+    <input id="nome" name="nome" type="text" required value="{{ request.form.get('nome', raia.nome if raia else '') }}"{% if erros.get('nome') %} aria-describedby="erro-nome"{% endif %}>
+    {% if erros.get("nome") %}<p id="erro-nome" class="erro-campo">{{ erros.nome }}</p>{% endif %}
+    <div class="acoes">
+      <button type="submit">{{ "Salvar alteracoes" if raia else "Criar raia" }}</button>
+      <a href="{{ url_for('apresentacao.configuracoes_quadro', quadro_id=quadro.id) }}">Cancelar</a>
+    </div>
+  </form>
+{% endblock %}

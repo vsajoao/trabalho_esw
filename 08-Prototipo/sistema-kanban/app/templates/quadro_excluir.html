@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+
+{% block title %}Excluir {{ quadro.nome }} | Sistema Kanban{% endblock %}
+
+{% block content %}
+  <p class="eyebrow">Confirmacao</p>
+  <h1>Excluir quadro</h1>
+  <section class="painel">
+    <p>Confirme a exclusao do quadro <strong>{{ quadro.nome }}</strong>.</p>
+    <p>Esta acao excluira o item selecionado. Deseja continuar?</p>
+    <p>As colunas e todos os dados vinculados ao quadro serao excluidos em cascata.</p>
+    <form method="post">
+      <div class="acoes">
+        <button class="botao-perigo" type="submit">Confirmar exclusao</button>
+        <a href="{{ url_for('apresentacao.quadro', quadro_id=quadro.id) }}">Cancelar</a>
+      </div>
+    </form>
+  </section>
+{% endblock %}

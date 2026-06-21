@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+
+{% block title %}Excluir {{ cartao.identificador }} | Sistema Kanban{% endblock %}
+
+{% block content %}
+  <p class="eyebrow">{{ quadro.nome }}</p>
+  <h1>Excluir cartao</h1>
+  <section class="painel">
+    <p>Confirme a exclusao do cartao <strong>{{ cartao.identificador }} - {{ cartao.nome }}</strong>.</p>
+    <p>Esta acao excluira o item selecionado. Deseja continuar?</p>
+    <p>O historico deste cartao tambem sera excluido.</p>
+    <form method="post">
+      <div class="acoes">
+        <button class="botao-perigo" type="submit">Confirmar exclusao</button>
+        <a href="{{ url_for('apresentacao.consultar_cartao', quadro_id=quadro.id, cartao_id=cartao.id) }}">Cancelar</a>
+      </div>
+    </form>
+  </section>
+{% endblock %}

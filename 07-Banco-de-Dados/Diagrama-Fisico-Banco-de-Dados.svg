@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+  <defs>
+    <style>
+      .bg { fill: #f7f7f5; }
+      .table { fill: #ffffff; stroke: #202124; stroke-width: 2; }
+      .header { fill: #dbeafe; stroke: #202124; stroke-width: 2; }
+      .history-header { fill: #fef3c7; stroke: #202124; stroke-width: 2; }
+      .title { font: 700 30px Arial, sans-serif; fill: #111827; }
+      .subtitle { font: 16px Arial, sans-serif; fill: #374151; }
+      .table-title { font: 700 20px Arial, sans-serif; fill: #111827; }
+      .field { font: 15px "DejaVu Sans Mono", monospace; fill: #111827; }
+      .key { font-weight: 700; fill: #1d4ed8; }
+      .relation { fill: none; stroke: #4b5563; stroke-width: 2.5; marker-end: url(#arrow); }
+      .relation-label { font: 700 14px Arial, sans-serif; fill: #374151; paint-order: stroke; stroke: #f7f7f5; stroke-width: 5px; }
+      .legend { font: 15px Arial, sans-serif; fill: #374151; }
+    </style>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto">
+      <path d="M0,0 L9,4.5 L0,9 z" fill="#4b5563"/>
+    </marker>
+  </defs>
+
+  <rect fill="#f7f7f5" width="1800" height="1300"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+  <text font-size="30" font-weight="700" x="40" y="48">Sistema Kanban - Diagrama Físico do Banco de Dados</text>
+  <text font-size="16" fill="#374151" x="40" y="78">SQLite · PK: chave primária · FK: chave estrangeira · UK: unicidade · NN: obrigatório</text>
+
+  <!-- Relacionamentos, desenhados atrás das tabelas -->
+  <g fill="none" stroke="#4b5563" stroke-width="2.5" marker-end="url(#arrow)">
+    <path d="M400 190 H450"/><path d="M880 190 H830"/>
+    <path d="M1240 210 H1300"/>
+    <path d="M1450 310 V330 H1110 V365"/><path d="M1450 310 V335 H690 V365"/>
+    <path d="M1650 310 V365"/><path d="M400 250 H420 V720 H1340"/>
+    <path d="M830 550 H1340"/><path d="M1250 570 H1340"/>
+    <path d="M1540 805 V865 H1450 V900"/><path d="M200 300 V1170 H900"/>
+    <path d="M690 705 V1215 H900"/><path d="M1110 730 V900"/>
+  </g>
+  <g font-size="14" font-weight="700" fill="#374151">
+    <text x="405" y="180">1:N</text><text x="835" y="180">1:N</text>
+    <text x="1250" y="202">1:N</text>
+    <text x="1118" y="333">1:N</text><text x="790" y="327">1:N</text>
+    <text x="1658" y="340">1:N</text><text x="850" y="712">1:N responsável</text>
+    <text x="1035" y="542">1:N posição</text><text x="1260" y="562">1:N posição</text>
+    <text x="1460" y="853">1:N eventos</text><text x="520" y="1162">1:N executor</text>
+    <text x="715" y="1207">1:N origem/destino</text><text x="1118" y="820">1:N origem/destino</text>
+  </g>
+
+  <!-- usuarios -->
+  <g transform="translate(40 105)">
+    <rect fill="#ffffff" stroke="#202124" stroke-width="2" width="360" height="195" rx="8"/>
+    <rect fill="#dbeafe" stroke="#202124" stroke-width="2" width="360" height="44" rx="8"/>
+    <text font-size="20" font-weight="700" x="16" y="29">usuarios</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="#1d4ed8" x="16" y="70">PK  id INTEGER</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#111827" x="16" y="96">NN  nome TEXT</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#111827" x="16" y="122">UK  email TEXT COLLATE NOCASE</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#111827" x="16" y="148">NN  senha_hash TEXT</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#111827" x="16" y="174">NN  criado_em TEXT</text>
+  </g>
+
+  <!-- usuarios_projetos -->
+  <g transform="translate(450 120)">
+    <rect fill="#ffffff" stroke="#202124" stroke-width="2" width="380" height="155" rx="8"/>
+    <rect fill="#dbeafe" stroke="#202124" stroke-width="2" width="380" height="44" rx="8"/>
+    <text font-size="20" font-weight="700" x="16" y="29">usuarios_projetos</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="#1d4ed8" x="16" y="72">PK/FK  usuario_id INTEGER</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="#1d4ed8" x="16" y="100">PK/FK  projeto_id INTEGER</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#111827" x="16" y="128">NN     associado_em TEXT</text>
+  </g>
+
+  <!-- projetos -->
+  <g transform="translate(880 105)">
+    <rect fill="#ffffff" stroke="#202124" stroke-width="2" width="360" height="180" rx="8"/>
+    <rect fill="#dbeafe" stroke="#202124" stroke-width="2" width="360" height="44" rx="8"/>
+    <text font-size="20" font-weight="700" x="16" y="29">projetos</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="#1d4ed8" x="16" y="70">PK  id INTEGER</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#111827" x="16" y="96">NN  nome TEXT</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#111827" x="16" y="122">    descricao TEXT</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#111827" x="16" y="148">NN  criado_em TEXT</text>
+  </g>
+
+  <!-- quadros -->
+  <g transform="translate(1300 105)">
+    <rect fill="#ffffff" stroke="#202124" stroke-width="2" width="450" height="205" rx="8"/>
+    <rect fill="#dbeafe" stroke="#202124" stroke-width="2" width="450" height="44" rx="8"/>
+    <text font-size="20" font-weight="700" x="16" y="29">quadros</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="#1d4ed8" x="16" y="70">PK     id INTEGER</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="#1d4ed8" x="16" y="96">FK/NN  projeto_id INTEGER</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#111827" x="16" y="122">NN     nome TEXT</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#111827" x="16" y="148">       descricao TEXT</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#111827" x="16" y="174">NN     criado_em / atualizado_em TEXT</text>
+  </g>
+
+  <!-- raias -->
+  <g transform="translate(460 365)">
+    <rect fill="#ffffff" stroke="#202124" stroke-width="2" width="370" height="340" rx="8"/>
+    <rect fill="#dbeafe" stroke="#202124" stroke-width="2" width="370" height="44" rx="8"/>
+    <text font-size="20" font-weight="700" x="16" y="29">raias</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="#1d4ed8" x="16" y="72">PK     id INTEGER</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="#1d4ed8" x="16" y="100">FK/NN  quadro_id INTEGER</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#111827" x="16" y="128">NN     nome TEXT</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#111827" x="16" y="156">UK/NN  ordem INTEGER</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#111827" x="16" y="184">NN     criado_em TEXT</text>
+    <line x1="16" y1="208" x2="354" y2="208" stroke="#d1d5db"/>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#111827" x="16" y="236">UK (quadro_id, ordem)</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#111827" x="16" y="264">UK (quadro_id, id)</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#111827" x="16" y="292">CK ordem &gt;= 0</text>
+  </g>
+
+  <!-- colunas -->
+  <g transform="translate(880 365)">
+    <rect fill="#ffffff" stroke="#202124" stroke-width="2" width="370" height="365" rx="8"/>
+    <rect fill="#dbeafe" stroke="#202124" stroke-width="2" width="370" height="44" rx="8"/>
+    <text font-size="20" font-weight="700" x="16" y="29">colunas</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="#1d4ed8" x="16" y="72">PK     id INTEGER</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="#1d4ed8" x="16" y="100">FK/NN  quadro_id INTEGER</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#111827" x="16" y="128">UK/NN  nome TEXT</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#111827" x="16" y="156">UK/NN  ordem INTEGER</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#111827" x="16" y="184">CK     limite_wip INTEGER</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#111827" x="16" y="212">NN     criado_em TEXT</text>
+    <line x1="16" y1="232" x2="354" y2="232" stroke="#d1d5db"/>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#111827" x="16" y="258">UK (quadro_id, nome/ordem)</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#111827" x="16" y="286">UK (quadro_id, id)</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#111827" x="16" y="314">CK nome IN (A Fazer,</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#111827" x="42" y="338">Fazendo, Feito)</text>
+  </g>
+
+  <!-- cartoes -->
+  <g transform="translate(1340 365)">
+    <rect fill="#ffffff" stroke="#202124" stroke-width="2" width="410" height="440" rx="8"/>
+    <rect fill="#dbeafe" stroke="#202124" stroke-width="2" width="410" height="44" rx="8"/>
+    <text font-size="20" font-weight="700" x="16" y="29">cartoes</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="#1d4ed8" x="16" y="70">PK     id INTEGER</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="#1d4ed8" x="16" y="96">FK/NN  quadro_id INTEGER</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#111827" x="16" y="122">UK/NN  identificador TEXT</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#111827" x="16" y="148">NN     nome TEXT</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="#1d4ed8" x="16" y="174">FK/NN  responsavel_id INTEGER</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#111827" x="16" y="200">NN     data_limite TEXT</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#111827" x="16" y="226">NN     prioridade TEXT</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#111827" x="16" y="252">NN     descricao TEXT</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="#1d4ed8" x="16" y="278">FK/NN  raia_id INTEGER</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="#1d4ed8" x="16" y="304">FK/NN  coluna_id INTEGER</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#111827" x="16" y="330">NN     criado_em / atualizado_em TEXT</text>
+    <line x1="16" y1="350" x2="394" y2="350" stroke="#d1d5db"/>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#111827" x="16" y="376">UK (quadro_id, identificador)</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#111827" x="16" y="402">FK (quadro_id, raia_id/coluna_id)</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#111827" x="16" y="428">CK prioridade; CK data ISO 8601</text>
+  </g>
+
+  <!-- historico_cartoes -->
+  <g transform="translate(900 900)">
+    <rect fill="#ffffff" stroke="#202124" stroke-width="2" width="850" height="350" rx="8"/>
+    <rect fill="#fef3c7" stroke="#202124" stroke-width="2" width="850" height="44" rx="8"/>
+    <text font-size="20" font-weight="700" x="16" y="29">historico_cartoes</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="#1d4ed8" x="16" y="72">PK     id INTEGER</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="#1d4ed8" x="16" y="100">FK/NN  quadro_id INTEGER</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="#1d4ed8" x="16" y="128">FK/NN  cartao_id INTEGER</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#111827" x="16" y="156">NN/CK  tipo_evento TEXT</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="#1d4ed8" x="16" y="184">FK     raia_origem_id INTEGER</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="#1d4ed8" x="16" y="212">FK     coluna_origem_id INTEGER</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="#1d4ed8" x="430" y="72">FK/NN  raia_destino_id INTEGER</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="#1d4ed8" x="430" y="100">FK/NN  coluna_destino_id INTEGER</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="#1d4ed8" x="430" y="128">FK/NN  usuario_id INTEGER</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#111827" x="430" y="156">NN     ocorrido_em TEXT</text>
+    <line x1="16" y1="236" x2="834" y2="236" stroke="#d1d5db"/>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#111827" x="16" y="264">FK (quadro_id, cartao_id) → cartoes</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#111827" x="16" y="292">FKs de posição → raias e colunas do mesmo quadro</text>
+    <text font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#111827" x="16" y="320">CK criação: origem nula; movimentação: origem e destino informados</text>
+  </g>
+
+  <text font-size="15" fill="#374151" x="40" y="1265">Relacionamentos de posição no histórico incluem tanto origem quanto destino. Métricas são calculadas a partir dos eventos persistidos.</text>
+  </g>
+</svg>

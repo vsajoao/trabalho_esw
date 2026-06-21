@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" fill="#202124" width="1600" height="1060" viewBox="0 0 1600 1060">
+  <style>
+    text { font-family: Arial, sans-serif; fill: #202124; }
+    .title { font-size: 32px; font-weight: 700; }
+    .frame-title { font-size: 23px; font-weight: 700; }
+    .label { font-size: 18px; }
+    .small { font-size: 16px; }
+    .panel { fill: #fff; stroke: #202124; stroke-width: 3; }
+    .bar { fill: #e5e7eb; stroke: #202124; stroke-width: 2; }
+    .field { fill: #fff; stroke: #555; stroke-width: 2; }
+    .button { fill: #d1d5db; stroke: #202124; stroke-width: 2; }
+    .message { fill: #f3f4f6; stroke: #202124; stroke-width: 2; }
+    .error { fill: #fff; stroke: #8b1e1e; stroke-width: 3; }
+  </style>
+  <rect width="1600" height="1060" fill="#f7f7f5"/>
+  <text x="40" y="48" font-size="32" font-weight="700">Storyboard 01 - Cadastro e autenticação</text>
+
+  <g transform="translate(40 80)">
+    <rect fill="#fff" stroke="#202124" stroke-width="3" width="740" height="440" rx="8"/>
+    <rect fill="#e5e7eb" stroke="#202124" stroke-width="2" width="740" height="48" rx="8"/>
+    <text x="20" y="32" font-size="23" font-weight="700">1. Login</text>
+    <text x="290" y="95" font-size="23" font-weight="700">Sistema Kanban</text>
+    <text x="205" y="145" font-size="18">E-mail *</text>
+    <rect x="205" y="158" width="330" height="42" fill="#fff" stroke="#555" stroke-width="2"/>
+    <text x="205" y="235" font-size="18">Senha *</text>
+    <rect x="205" y="248" width="330" height="42" fill="#fff" stroke="#555" stroke-width="2"/>
+    <rect x="205" y="320" width="330" height="46" fill="#e5e7eb" stroke="#202124" stroke-width="2" rx="5"/>
+    <text x="342" y="350" font-size="18">Entrar</text>
+    <text x="277" y="405" font-size="16">Não possui conta? Criar conta</text>
+  </g>
+
+  <g transform="translate(820 80)">
+    <rect fill="#fff" stroke="#202124" stroke-width="3" width="740" height="440" rx="8"/>
+    <rect fill="#e5e7eb" stroke="#202124" stroke-width="2" width="740" height="48" rx="8"/>
+    <text x="20" y="32" font-size="23" font-weight="700">2. Cadastro</text>
+    <text x="70" y="90" font-size="18">Nome *</text><rect x="70" y="102" width="270" height="38" fill="#fff" stroke="#555" stroke-width="2"/>
+    <text x="400" y="90" font-size="18">E-mail *</text><rect x="400" y="102" width="270" height="38" fill="#fff" stroke="#555" stroke-width="2"/>
+    <text x="70" y="185" font-size="18">Senha *</text><rect x="70" y="197" width="270" height="38" fill="#fff" stroke="#555" stroke-width="2"/>
+    <text x="400" y="185" font-size="18">Confirmar senha *</text><rect x="400" y="197" width="270" height="38" fill="#fff" stroke="#555" stroke-width="2"/>
+    <text x="70" y="275" font-size="16">* Campos obrigatórios</text>
+    <rect x="400" y="310" width="130" height="44" fill="#e5e7eb" stroke="#202124" stroke-width="2" rx="5"/><text x="431" y="339" font-size="18">Cancelar</text>
+    <rect x="540" y="310" width="130" height="44" fill="#e5e7eb" stroke="#202124" stroke-width="2" rx="5"/><text x="570" y="339" font-size="18">Cadastrar</text>
+  </g>
+
+  <g transform="translate(40 570)">
+    <rect fill="#fff" stroke="#202124" stroke-width="3" width="740" height="440" rx="8"/>
+    <rect fill="#e5e7eb" stroke="#202124" stroke-width="2" width="740" height="48" rx="8"/>
+    <text x="20" y="32" font-size="23" font-weight="700">3. Validação</text>
+    <rect x="105" y="85" width="530" height="58" fill="#fff" stroke="#8b1e1e" stroke-width="3" rx="5"/>
+    <text x="130" y="120" font-size="18">Não foi possível entrar. Verifique os dados.</text>
+    <text x="205" y="190" font-size="18">E-mail *</text>
+    <rect x="205" y="202" width="330" height="42" fill="#fff" stroke="#8b1e1e" stroke-width="3"/>
+    <text x="205" y="270" font-size="16">Informe um e-mail válido.</text>
+    <text x="205" y="315" font-size="18">Senha *</text>
+    <rect x="205" y="327" width="330" height="42" fill="#fff" stroke="#555" stroke-width="2"/>
+    <rect x="205" y="385" width="330" height="38" fill="#e5e7eb" stroke="#202124" stroke-width="2" rx="5"/>
+    <text x="342" y="411" font-size="18">Entrar</text>
+  </g>
+
+  <g transform="translate(820 570)">
+    <rect fill="#fff" stroke="#202124" stroke-width="3" width="740" height="440" rx="8"/>
+    <rect fill="#e5e7eb" stroke="#202124" stroke-width="2" width="740" height="48" rx="8"/>
+    <text x="20" y="32" font-size="23" font-weight="700">4. Projetos após autenticação</text>
+    <rect x="40" y="72" width="660" height="48" fill="#f3f4f6" stroke="#202124" stroke-width="2" rx="5"/>
+    <text x="62" y="103" font-size="18">Acesso realizado com sucesso.</text>
+    <text x="40" y="165" font-size="23" font-weight="700">Meus projetos</text>
+    <rect x="40" y="190" width="300" height="120" fill="#fff" stroke="#555" stroke-width="2" rx="5"/>
+    <text x="65" y="230" font-size="18">Projeto ESW</text><text x="65" y="265" font-size="16">2 quadros disponíveis</text>
+    <rect x="400" y="190" width="300" height="120" fill="#fff" stroke="#555" stroke-width="2" rx="5"/>
+    <text x="425" y="230" font-size="18">Projeto Pesquisa</text><text x="425" y="265" font-size="16">1 quadro disponível</text>
+    <text x="40" y="375" font-size="16">Selecione um projeto do qual você participa.</text>
+  </g>
+</svg>

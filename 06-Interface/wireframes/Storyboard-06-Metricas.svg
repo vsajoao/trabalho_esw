@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" fill="#202124" width="1600" height="1060" viewBox="0 0 1600 1060">
+  <style>
+    text{font-family:Arial,sans-serif;fill:#202124}.title{font-size:32px;font-weight:700}.ft{font-size:23px;font-weight:700}.big{font-size:38px;font-weight:700}.label{font-size:18px}.small{font-size:16px}.panel{fill:#fff;stroke:#202124;stroke-width:3}.bar,.head,.button{fill:#e5e7eb;stroke:#202124;stroke-width:2}.field,.card{fill:#fff;stroke:#555;stroke-width:2}.metric{fill:#f3f4f6;stroke:#202124;stroke-width:2}
+  </style>
+  <rect width="1600" height="1060" fill="#f7f7f5"/><text x="40" y="48" font-size="32" font-weight="700">Storyboard 06 - Consulta de métricas</text>
+  <g transform="translate(40 80)"><rect fill="#fff" stroke="#202124" stroke-width="3" width="740" height="440" rx="8"/><rect fill="#e5e7eb" stroke="#202124" stroke-width="2" width="740" height="48" rx="8"/><text x="20" y="32" font-size="23" font-weight="700">1. Acessar pelo quadro</text>
+    <text x="30" y="90" font-size="16">Projeto ESW / Desenvolvimento</text><rect x="555" y="62" width="155" height="42" fill="#e5e7eb" stroke="#202124" stroke-width="2"/><text x="590" y="90" font-size="18">Métricas</text>
+    <rect x="30" y="130" width="210" height="48" fill="#e5e7eb" stroke="#202124" stroke-width="2"/><text x="55" y="161" font-size="18">A Fazer  2/5</text><rect x="265" y="130" width="210" height="48" fill="#e5e7eb" stroke="#202124" stroke-width="2"/><text x="290" y="161" font-size="18">Fazendo  3/3</text><rect x="500" y="130" width="210" height="48" fill="#e5e7eb" stroke="#202124" stroke-width="2"/><text x="525" y="161" font-size="18">Feito  7/--</text>
+    <rect x="48" y="215" width="175" height="70" fill="#fff" stroke="#555" stroke-width="2"/><text x="65" y="245" font-size="16">KAN-23</text><text x="65" y="270" font-size="16">Criar métricas</text>
+    <text x="30" y="350" font-size="18">Selecione “Métricas” para analisar o fluxo.</text>
+  </g>
+  <g transform="translate(820 80)"><rect fill="#fff" stroke="#202124" stroke-width="3" width="740" height="440" rx="8"/><rect fill="#e5e7eb" stroke="#202124" stroke-width="2" width="740" height="48" rx="8"/><text x="20" y="32" font-size="23" font-weight="700">2. Definir período</text>
+    <text x="45" y="95" font-size="23" font-weight="700">Métricas · Desenvolvimento</text>
+    <text x="45" y="155" font-size="18">Data inicial</text><rect x="45" y="170" width="250" height="42" fill="#fff" stroke="#555" stroke-width="2"/><text x="65" y="198" font-size="16">01/06/2026</text>
+    <text x="335" y="155" font-size="18">Data final</text><rect x="335" y="170" width="250" height="42" fill="#fff" stroke="#555" stroke-width="2"/><text x="355" y="198" font-size="16">30/06/2026</text><rect x="605" y="170" width="95" height="42" fill="#e5e7eb" stroke="#202124" stroke-width="2"/><text x="620" y="198" font-size="16">Aplicar</text>
+    <rect x="45" y="255" width="655" height="88" fill="#f3f4f6" stroke="#202124" stroke-width="2"/><text x="65" y="287" font-size="16">O período selecionado determina o throughput e os cartões</text><text x="65" y="315" font-size="16">concluídos apresentados na tabela de tempos.</text>
+    <text x="45" y="395" font-size="16">WIP representa a quantidade atual, independentemente do período.</text>
+  </g>
+  <g transform="translate(40 570)"><rect fill="#fff" stroke="#202124" stroke-width="3" width="740" height="440" rx="8"/><rect fill="#e5e7eb" stroke="#202124" stroke-width="2" width="740" height="48" rx="8"/><text x="20" y="32" font-size="23" font-weight="700">3. Indicadores de fluxo</text>
+    <text x="35" y="92" font-size="16">Período: 01/06/2026 a 30/06/2026</text>
+    <rect x="35" y="125" width="315" height="150" fill="#f3f4f6" stroke="#202124" stroke-width="2" rx="6"/><text x="60" y="165" font-size="23" font-weight="700">Throughput</text><text x="60" y="220" font-size="38" font-weight="700">7 cartões</text><text x="60" y="252" font-size="16">Entraram em Feito no período</text>
+    <rect x="390" y="125" width="315" height="150" fill="#f3f4f6" stroke="#202124" stroke-width="2" rx="6"/><text x="415" y="165" font-size="23" font-weight="700">Work-in-progress</text><text x="415" y="220" font-size="38" font-weight="700">3 cartões</text><text x="415" y="252" font-size="16">Atualmente em Fazendo</text>
+    <text x="35" y="330" font-size="16">[i] Throughput: cartões distintos concluídos no período.</text><text x="35" y="365" font-size="16">[i] WIP: quantidade atual de cartões em Fazendo.</text>
+  </g>
+  <g transform="translate(820 570)"><rect fill="#fff" stroke="#202124" stroke-width="3" width="740" height="440" rx="8"/><rect fill="#e5e7eb" stroke="#202124" stroke-width="2" width="740" height="48" rx="8"/><text x="20" y="32" font-size="23" font-weight="700">4. Cycle time e lead time</text>
+    <rect x="35" y="85" width="670" height="48" fill="#e5e7eb" stroke="#202124" stroke-width="2"/><text x="52" y="115" font-size="16">Cartão</text><text x="330" y="115" font-size="16">Cycle time</text><text x="520" y="115" font-size="16">Lead time</text>
+    <rect x="35" y="133" width="670" height="55" fill="#fff" stroke="#555" stroke-width="2"/><text x="52" y="166" font-size="16">KAN-10 · Revisar histórias</text><text x="345" y="166" font-size="16">2 dias</text><text x="535" y="166" font-size="16">5 dias</text>
+    <rect x="35" y="188" width="670" height="55" fill="#fff" stroke="#555" stroke-width="2"/><text x="52" y="221" font-size="16">KAN-12 · Criar visão</text><text x="345" y="221" font-size="16">3 dias</text><text x="535" y="221" font-size="16">8 dias</text>
+    <rect x="35" y="243" width="670" height="55" fill="#fff" stroke="#555" stroke-width="2"/><text x="52" y="276" font-size="16">KAN-14 · Sem entrada em Fazendo</text><text x="345" y="276" font-size="16">Sem dados suficientes</text><text x="570" y="276" font-size="16">4 dias</text>
+    <text x="35" y="345" font-size="16">[i] Cycle: primeira entrada em Fazendo até primeira entrada em Feito.</text><text x="35" y="380" font-size="16">[i] Lead: criação até primeira entrada em Feito.</text>
+  </g>
+</svg>

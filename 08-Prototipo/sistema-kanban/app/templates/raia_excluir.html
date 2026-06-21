@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block title %}Excluir {{ raia.nome }} | Sistema Kanban{% endblock %}
+
+{% block content %}
+  <p class="eyebrow">{{ quadro.nome }}</p>
+  <h1>Excluir raia</h1>
+  <div class="painel">
+    <p>Confirme a exclusao da raia <strong>{{ raia.nome }}</strong>.</p>
+    <p>Esta acao excluira o item selecionado. Deseja continuar?</p>
+    <p>A exclusao sera rejeitada se houver cartao ou historico vinculado.</p>
+    <div class="acoes">
+      <form method="post"><button class="botao-perigo" type="submit">Confirmar exclusao</button></form>
+      <a href="{{ url_for('apresentacao.configuracoes_quadro', quadro_id=quadro.id) }}">Cancelar</a>
+    </div>
+  </div>
+{% endblock %}

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" fill="#202124" width="1600" height="1060" viewBox="0 0 1600 1060">
+  <style>
+    text{font-family:Arial,sans-serif;fill:#202124}.title{font-size:32px;font-weight:700}.ft{font-size:23px;font-weight:700}.label{font-size:18px}.small{font-size:16px}.panel{fill:#fff;stroke:#202124;stroke-width:3}.bar,.head,.button{fill:#e5e7eb;stroke:#202124;stroke-width:2}.field,.card{fill:#fff;stroke:#555;stroke-width:2}.warn{fill:#fff;stroke:#8a5a00;stroke-width:4}
+  </style>
+  <rect width="1600" height="1060" fill="#f7f7f5"/><text x="40" y="48" font-size="32" font-weight="700">Storyboard 03 - Gerenciamento de raias e limite WIP</text>
+  <g transform="translate(40 80)"><rect fill="#fff" stroke="#202124" stroke-width="3" width="740" height="440" rx="8"/><rect fill="#e5e7eb" stroke="#202124" stroke-width="2" width="740" height="48" rx="8"/><text x="20" y="32" font-size="23" font-weight="700">1. Quadro com raias e WIP</text>
+    <text x="22" y="83" font-size="16">Projeto ESW / Desenvolvimento</text><rect x="575" y="58" width="140" height="36" fill="#e5e7eb" stroke="#202124" stroke-width="2"/><text x="592" y="83" font-size="16">Configurações</text>
+    <text x="22" y="130" font-size="18">Raia: Produto</text><rect x="22" y="145" width="220" height="42" fill="#e5e7eb" stroke="#202124" stroke-width="2"/><text x="50" y="173" font-size="16">A Fazer  2/5</text><rect x="252" y="145" width="220" height="42" fill="#e5e7eb" stroke="#202124" stroke-width="2"/><text x="280" y="173" font-size="16">Fazendo  3/3</text><rect x="482" y="145" width="220" height="42" fill="#e5e7eb" stroke="#202124" stroke-width="2"/><text x="510" y="173" font-size="16">Feito  4/--</text>
+    <rect x="252" y="200" width="200" height="55" fill="#fff" stroke="#555" stroke-width="2"/><text x="268" y="233" font-size="16">KAN-12 · Alta</text>
+    <line x1="22" y1="285" x2="702" y2="285" stroke="#555" stroke-width="2"/><text x="22" y="320" font-size="18">Raia: Infraestrutura</text>
+    <rect x="22" y="335" width="220" height="55" fill="#fff" stroke="#555" stroke-width="2"/><text x="38" y="368" font-size="16">KAN-18 · Média</text>
+  </g>
+  <g transform="translate(820 80)"><rect fill="#fff" stroke="#202124" stroke-width="3" width="740" height="440" rx="8"/><rect fill="#e5e7eb" stroke="#202124" stroke-width="2" width="740" height="48" rx="8"/><text x="20" y="32" font-size="23" font-weight="700">2. Gerenciar raias</text>
+    <text x="35" y="95" font-size="23" font-weight="700">Raias do quadro</text><rect x="545" y="65" width="155" height="42" fill="#e5e7eb" stroke="#202124" stroke-width="2"/><text x="570" y="93" font-size="18">+ Nova raia</text>
+    <rect x="35" y="130" width="665" height="60" fill="#fff" stroke="#555" stroke-width="2"/><text x="55" y="166" font-size="18">Produto</text><text x="470" y="166" font-size="16">Editar   Excluir</text>
+    <rect x="35" y="210" width="665" height="60" fill="#fff" stroke="#555" stroke-width="2"/><text x="55" y="246" font-size="18">Infraestrutura</text><text x="470" y="246" font-size="16">Editar   Excluir</text>
+    <text x="35" y="315" font-size="18">Nome da raia *</text><rect x="35" y="330" width="440" height="42" fill="#fff" stroke="#555" stroke-width="2"/><rect x="500" y="330" width="95" height="42" fill="#e5e7eb" stroke="#202124" stroke-width="2"/><text x="522" y="358" font-size="16">Salvar</text>
+    <text x="35" y="405" font-size="16">Excluir exige confirmação.</text>
+  </g>
+  <g transform="translate(40 570)"><rect fill="#fff" stroke="#202124" stroke-width="3" width="740" height="440" rx="8"/><rect fill="#e5e7eb" stroke="#202124" stroke-width="2" width="740" height="48" rx="8"/><text x="20" y="32" font-size="23" font-weight="700">3. Configurar limite WIP</text>
+    <text x="100" y="110" font-size="18">Coluna</text><rect x="100" y="125" width="540" height="44" fill="#fff" stroke="#555" stroke-width="2"/><text x="120" y="154" font-size="18">Fazendo</text>
+    <text x="100" y="220" font-size="18">Limite WIP *</text><rect x="100" y="235" width="200" height="44" fill="#fff" stroke="#555" stroke-width="2"/><text x="120" y="264" font-size="18">3</text>
+    <text x="100" y="315" font-size="16">Informe um número inteiro maior ou igual a zero.</text><rect x="390" y="350" width="115" height="42" fill="#e5e7eb" stroke="#202124" stroke-width="2"/><text x="414" y="378" font-size="18">Cancelar</text><rect x="525" y="350" width="115" height="42" fill="#e5e7eb" stroke="#202124" stroke-width="2"/><text x="555" y="378" font-size="18">Salvar</text>
+  </g>
+  <g transform="translate(820 570)"><rect fill="#fff" stroke="#202124" stroke-width="3" width="740" height="440" rx="8"/><rect fill="#e5e7eb" stroke="#202124" stroke-width="2" width="740" height="48" rx="8"/><text x="20" y="32" font-size="23" font-weight="700">4. Aviso de limite WIP</text>
+    <rect x="45" y="80" width="650" height="75" fill="#fff" stroke="#8a5a00" stroke-width="4" rx="6"/><text x="70" y="112" font-size="18">Aviso: limite WIP atingido em Fazendo.</text><text x="70" y="140" font-size="16">3 de 3 cartões. A movimentação continua permitida.</text>
+    <rect x="45" y="195" width="650" height="52" fill="#e5e7eb" stroke="#202124" stroke-width="2"/><text x="70" y="228" font-size="23" font-weight="700">Fazendo  3/3  ·  LIMITE ATINGIDO</text>
+    <rect x="65" y="280" width="185" height="70" fill="#fff" stroke="#555" stroke-width="2"/><text x="82" y="310" font-size="16">KAN-12</text><text x="82" y="336" font-size="16">Responsável: Ana</text>
+    <rect x="275" y="280" width="185" height="70" fill="#fff" stroke="#555" stroke-width="2"/><text x="292" y="310" font-size="16">KAN-14</text><text x="292" y="336" font-size="16">Responsável: Rui</text>
+    <rect x="485" y="280" width="185" height="70" fill="#fff" stroke="#555" stroke-width="2"/><text x="502" y="310" font-size="16">KAN-19</text><text x="502" y="336" font-size="16">Responsável: Lia</text>
+  </g>
+</svg>

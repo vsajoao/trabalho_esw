@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+
+{% block title %}Diagnostico | Sistema Kanban{% endblock %}
+
+{% block content %}
+  <p class="eyebrow">Prototipo 1.0</p>
+  <h1>Sistema Kanban</h1>
+  <section class="diagnostico" aria-labelledby="titulo-diagnostico">
+    <h2 id="titulo-diagnostico">Diagnostico do ambiente</h2>
+    <dl>
+      <div>
+        <dt>Aplicacao</dt>
+        <dd>Em execucao</dd>
+      </div>
+      <div>
+        <dt>Persistencia configurada</dt>
+        <dd>{{ database_type }}</dd>
+      </div>
+    </dl>
+    <p>Estrutura inicial carregada. As funcionalidades Kanban serao implementadas nas proximas etapas.</p>
+  </section>
+{% endblock %}

@@ -1,0 +1,44 @@
+# Segredos e configuracao local
+.env
+.env.*
+!.env.example
+
+# Ambientes e artefatos Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Bancos e dados locais
+instance/
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.sqlite-wal
+*.sqlite-shm
+
+# Logs e arquivos temporarios
+*.log
+logs/
+*.tmp
+*.temp
+*~
+
+# Estado pessoal do Obsidian
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.trash/
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

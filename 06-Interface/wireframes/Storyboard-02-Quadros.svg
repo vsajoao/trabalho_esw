@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" fill="#202124" width="1600" height="1060" viewBox="0 0 1600 1060">
+  <style>
+    text { font-family: Arial, sans-serif; fill: #202124; } .title { font-size:32px;font-weight:700 } .ft { font-size:23px;font-weight:700 } .label { font-size:18px } .small { font-size:16px }
+    .panel { fill:#fff;stroke:#202124;stroke-width:3 } .bar,.button { fill:#e5e7eb;stroke:#202124;stroke-width:2 } .field,.card { fill:#fff;stroke:#555;stroke-width:2 } .msg { fill:#f3f4f6;stroke:#202124;stroke-width:2 }
+  </style>
+  <rect width="1600" height="1060" fill="#f7f7f5"/><text x="40" y="48" font-size="32" font-weight="700">Storyboard 02 - Seleção de projeto e gerenciamento de quadros</text>
+  <g transform="translate(40 80)"><rect fill="#fff" stroke="#202124" stroke-width="3" width="740" height="440" rx="8"/><rect fill="#e5e7eb" stroke="#202124" stroke-width="2" width="740" height="48" rx="8"/><text x="20" y="32" font-size="23" font-weight="700">1. Selecionar projeto</text>
+    <text x="38" y="92" font-size="23" font-weight="700">Meus projetos</text><text x="550" y="92" font-size="16">Usuário: Ana</text>
+    <rect x="38" y="125" width="310" height="150" fill="#fff" stroke="#555" stroke-width="2" rx="6"/><text x="65" y="170" font-size="23" font-weight="700">Projeto ESW</text><text x="65" y="205" font-size="16">Participante</text><rect x="65" y="225" width="120" height="34" fill="#e5e7eb" stroke="#202124" stroke-width="2" rx="4"/><text x="94" y="248" font-size="16">Selecionar</text>
+    <rect x="390" y="125" width="310" height="150" fill="#fff" stroke="#555" stroke-width="2" rx="6"/><text x="417" y="170" font-size="23" font-weight="700">Pesquisa</text><text x="417" y="205" font-size="16">Gestor</text><rect x="417" y="225" width="120" height="34" fill="#e5e7eb" stroke="#202124" stroke-width="2" rx="4"/><text x="446" y="248" font-size="16">Selecionar</text>
+    <text x="38" y="345" font-size="16">A tela não oferece criação ou edição de projetos.</text>
+  </g>
+  <g transform="translate(820 80)"><rect fill="#fff" stroke="#202124" stroke-width="3" width="740" height="440" rx="8"/><rect fill="#e5e7eb" stroke="#202124" stroke-width="2" width="740" height="48" rx="8"/><text x="20" y="32" font-size="23" font-weight="700">2. Consultar quadros</text>
+    <text x="35" y="90" font-size="16">Projetos / Projeto ESW / Quadros</text><text x="35" y="135" font-size="23" font-weight="700">Quadros</text><rect x="560" y="100" width="140" height="42" fill="#e5e7eb" stroke="#202124" stroke-width="2" rx="5"/><text x="587" y="128" font-size="18">+ Criar quadro</text>
+    <rect x="35" y="170" width="665" height="62" fill="#fff" stroke="#555" stroke-width="2"/><text x="55" y="207" font-size="18">Desenvolvimento</text><text x="455" y="207" font-size="16">Abrir   Editar   Excluir</text>
+    <rect x="35" y="250" width="665" height="62" fill="#fff" stroke="#555" stroke-width="2"/><text x="55" y="287" font-size="18">Planejamento</text><text x="455" y="287" font-size="16">Abrir   Editar   Excluir</text>
+    <text x="35" y="370" font-size="16">Consultar: selecionar “Abrir” no quadro desejado.</text>
+  </g>
+  <g transform="translate(40 570)"><rect fill="#fff" stroke="#202124" stroke-width="3" width="740" height="440" rx="8"/><rect fill="#e5e7eb" stroke="#202124" stroke-width="2" width="740" height="48" rx="8"/><text x="20" y="32" font-size="23" font-weight="700">3. Criar ou editar quadro</text>
+    <text x="100" y="105" font-size="18">Nome do quadro *</text><rect x="100" y="120" width="540" height="42" fill="#fff" stroke="#555" stroke-width="2"/>
+    <text x="100" y="210" font-size="18">Descrição</text><rect x="100" y="225" width="540" height="95" fill="#fff" stroke="#555" stroke-width="2"/>
+    <text x="100" y="350" font-size="16">* Campo obrigatório</text><rect x="395" y="350" width="115" height="42" fill="#e5e7eb" stroke="#202124" stroke-width="2" rx="4"/><text x="420" y="378" font-size="18">Cancelar</text><rect x="525" y="350" width="115" height="42" fill="#e5e7eb" stroke="#202124" stroke-width="2" rx="4"/><text x="555" y="378" font-size="18">Salvar</text>
+  </g>
+  <g transform="translate(820 570)"><rect fill="#fff" stroke="#202124" stroke-width="3" width="740" height="440" rx="8"/><rect fill="#e5e7eb" stroke="#202124" stroke-width="2" width="740" height="48" rx="8"/><text x="20" y="32" font-size="23" font-weight="700">4. Confirmar exclusão e resultado</text>
+    <rect x="85" y="90" width="570" height="210" fill="#fff" stroke="#555" stroke-width="2" rx="6"/><text x="115" y="135" font-size="23" font-weight="700">Excluir quadro?</text><text x="115" y="180" font-size="18">Quadro: Planejamento</text><text x="115" y="220" font-size="16">Esta ação excluirá o item selecionado.</text><text x="115" y="250" font-size="16">Deseja continuar?</text>
+    <rect x="365" y="255" width="120" height="38" fill="#e5e7eb" stroke="#202124" stroke-width="2"/><text x="390" y="281" font-size="16">Cancelar</text><rect x="500" y="255" width="120" height="38" fill="#e5e7eb" stroke="#202124" stroke-width="2"/><text x="523" y="281" font-size="16">Confirmar</text>
+    <rect x="85" y="335" width="570" height="55" fill="#f3f4f6" stroke="#202124" stroke-width="2" rx="5"/><text x="110" y="370" font-size="18">Quadro excluído com sucesso.</text>
+  </g>
+</svg>

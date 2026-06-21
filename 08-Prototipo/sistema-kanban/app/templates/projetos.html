@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% block title %}Projetos | Sistema Kanban{% endblock %}
+
+{% block content %}
+  <p class="eyebrow">Area autenticada</p>
+  <h1>Seus projetos</h1>
+  <p>Usuario: {{ current_user.nome }}</p>
+
+  {% if projetos %}
+    <div class="lista-projetos">
+      {% for projeto in projetos %}
+        <article class="painel">
+          <h2>{{ projeto.nome }}</h2>
+          <p>{{ projeto.descricao or "Projeto sem descricao." }}</p>
+          <a class="botao" href="{{ url_for('apresentacao.quadros', projeto_id=projeto.id) }}">Acessar quadros</a>
+        </article>
+      {% endfor %}
+    </div>
+  {% else %}
+    <section class="painel estado-vazio">
+      <h2>Nenhum projeto disponivel</h2>
+      <p>Sua conta ainda nao participa de um projeto. Solicite a associacao ao responsavel pela administracao do sistema.</p>
+    </section>
+  {% endif %}
+{% endblock %}
